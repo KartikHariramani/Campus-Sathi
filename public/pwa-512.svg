@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <!-- Background with rounded corners -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+  
+  <!-- Outer subtle circular glow -->
+  <circle cx="256" cy="256" r="190" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="4" stroke-dasharray="8 8" />
+
+  <!-- Graduation Mortarboard Hat Icon -->
+  <g filter="url(#shadow)">
+    <!-- Top Cap Diamond -->
+    <polygon points="256,110 420,185 256,260 92,185" fill="#ffffff" />
+    <!-- Cap Rim Underneath -->
+    <path d="M150,222 L150,300 C150,340 256,365 256,365 C256,365 362,340 362,300 L362,222 L256,270 Z" fill="#e2e8f0" opacity="0.95" />
+    <!-- Tassel Ribbon & Ball -->
+    <path d="M380,195 L405,275 L395,335" fill="none" stroke="url(#accentGrad)" stroke-width="8" stroke-linecap="round" />
+    <circle cx="395" cy="345" r="14" fill="url(#accentGrad)" />
+    <!-- Center Button -->
+    <circle cx="256" cy="185" r="10" fill="url(#accentGrad)" />
+  </g>
+
+  <!-- Connect Circles / Sathi Symbol -->
+  <g transform="translate(256, 390)" text-anchor="middle">
+    <!-- Inner pill badge -->
+    <rect x="-140" y="-20" width="280" height="42" rx="21" fill="#ffffff" filter="url(#shadow)" />
+    <text x="0" y="8" font-family="Inter, system-ui, sans-serif" font-weight="900" font-size="20" fill="#1e3a8a" letter-spacing="1">
+      CAMPUS SATHI
+    </text>
+  </g>
+</svg>
